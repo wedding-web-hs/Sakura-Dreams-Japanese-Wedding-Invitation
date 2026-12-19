@@ -1,0 +1,45 @@
+:root {
+  /* Core Prompt Palette */
+  --color-rice-paper: #f5f0e7;
+  --color-sakura-pink: #e8b5c1;
+  --color-vermilion: #b84940;
+  --color-charcoal: #292929;
+  --color-soft-beige: #d9cbb8;
+
+  /* Derived Tonal Harmonies (strictly mixed from core palette) */
+  --color-paper-highlight: #faf7f2;
+  --color-paper-shadow: #e6dccb;
+  --color-ink-muted: rgba(41, 41, 41, 0.72);
+  --color-ink-whisper: rgba(41, 41, 41, 0.48);
+  --color-ink-hairline: rgba(41, 41, 41, 0.14);
+  --color-sakura-wash: rgba(232, 181, 193, 0.28);
+  --color-sakura-deep: #d494a4;
+  --color-vermilion-soft: rgba(184, 73, 64, 0.14);
+  --color-beige-veil: rgba(217, 203, 184, 0.42);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', 'Shippori Mincho', Georgia, serif;
+  --font-kanji: 'Shippori Mincho', 'Yuji Syuku', serif;
+  --font-brush: 'Yuji Syuku', 'Shippori Mincho', serif;
+  --font-ui: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Spacing & Layout */
+  --container-max: 1140px;
+  --section-pad-y: clamp(4.5rem, 9vw, 8.5rem);
+  --section-pad-x: clamp(1.25rem, 4vw, 3rem);
+
+  /* Tactile Paper Elevation */
+  --shadow-paper-sm:
+    0 2px 6px rgba(41, 41, 41, 0.05),
+    0 8px 24px rgba(41, 41, 41, 0.06);
+  --shadow-paper-md:
+    0 4px 12px rgba(41, 41, 41, 0.06),
+    0 18px 46px rgba(41, 41, 41, 0.09);
+  --shadow-paper-lg:
+    0 10px 25px rgba(41, 41, 41, 0.08),
+    0 32px 72px rgba(41, 41, 41, 0.12);
+
+  /* Transitions */
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-paper: cubic-bezier(0.32, 0.94, 0.6, 1);
+}
